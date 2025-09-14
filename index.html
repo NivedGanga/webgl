@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>WebGL Demo</title>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gl-matrix/2.8.1/gl-matrix-min.js"
+      integrity="sha512-zhHQR0/H5SEBL3Wn6yYSaTTZej12z0hVZKOv3TwCUXT1z5qeqGcXJLLrbERYRScEDDpYIJhPC1fk31gqR783iQ=="
+      crossorigin="anonymous"
+      defer></script>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=cancel" />
+      <style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 1,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+      </style>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <script src="webgl1.js" type="module"></script>
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body>
+    <div class="relative">
+        <canvas class="" id="gl-canvas"></canvas>
+        <span id="close-icon" class="material-symbols-outlined absolute">cancel</span>
+        <div class="flex gap-10 justify-center">
+            <div id="square1" class="w-8 h-8 bg-gray-500 text-white flex items-center justify-center">1</div>
+            <div id="square2" class="w-8 h-8 bg-gray-500 text-white flex items-center justify-center">2</div>
+            <div id="square3" class="w-8 h-8 bg-gray-500 text-white flex items-center justify-center">3</div>
+            <div id="square4" class="w-8 h-8 bg-gray-500 text-white flex items-center justify-center">4</div>
+        </div>
+    </div>
+  </body>
+</html>
